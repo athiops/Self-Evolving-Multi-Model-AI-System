@@ -31,7 +31,7 @@ JARVIS-X is a Self-Evolving Multi-Model AI System that combines cutting-edge mac
 What Makes JARVIS-X Revolutionary?
 ✅ Self-Evolving: Learns continuously without manual retraining
 ⚠️ Federated Learning: Demo simulation plus an experimental local-update API; not production-secure
-✅ Explainable: Transparent AI decisions you can trust
+⚠️ Explainable: Experimental explanations; validate fidelity and completeness before relying on them
 ✅ Voice-Enabled: Tony Stark-style natural language interaction
 ✅ Multi-Domain: Healthcare, Finance, Manufacturing, Education, and more
 ⚠️ Research Prototype: Requires security, validation, and deployment hardening before production use
@@ -149,10 +149,10 @@ Banking Fraud Detection Across 5 Banks:
 → All banks benefit from improved model
 Key Features:
 
-✅ Zero raw data exposure (privacy-preserving)
+⚠️ Raw data is not intentionally sent to the aggregator in the demo; this alone does not guarantee privacy
 ✅ Detects both sudden and gradual changes
 ✅ Works across organizational boundaries
-✅ GDPR/HIPAA compliant
+⚠️ Not certified or demonstrated as GDPR/HIPAA compliant; compliance requires deployment-specific legal, security, and operational controls
 MODEL-3: Digital Twin Simulator
 Purpose: Future prediction and what-if scenario testing
 
@@ -495,6 +495,8 @@ Production Checklist
  Backup strategy (configure as needed)
  Monitoring/alerting (configure as needed)
 📊 Performance Metrics
+
+> **Benchmark provenance:** The values below are currently repository-reported figures, not independently verified benchmark results. Reproduce them with documented datasets, splits, hardware, seeds, and evaluation scripts before using them in research claims or product decisions.
 Metric	Value	Industry Avg
 Anomaly Detection Accuracy	98.5%	92%
 False Positive Rate	0.8%	5%
@@ -502,7 +504,7 @@ Prediction Latency	<500ms	2-5s
 Drift Detection Time	<1min	Hours
 Voice Recognition Accuracy	95%+	90%
 System Uptime	99.9%	99.5%
-Federated Privacy	100%	N/A
+Federated privacy	Not measured / not guaranteed	N/A
 🎯 Key Features Summary
 🧠 Intelligence
  Self-evolving (no retraining)
@@ -553,7 +555,7 @@ Experiment with federated learning
 Develop new XAI methods
 Multi-domain AI integration
 For Developers
-Production-ready codebase
+Research/demo codebase; production readiness requires independent testing and security hardening
 API-first architecture
 Modern tech stack
 Comprehensive documentation
@@ -571,8 +573,8 @@ NOT financial advice
 For educational/research demonstration purposes
 Data Privacy
 Simulated data used for demo purposes
-Federated learning protects real data
-GDPR/HIPAA compliance features built-in
+The experimental aggregation interface is designed to exchange model updates rather than raw records; model updates may still reveal information
+No GDPR/HIPAA compliance certification or complete compliance implementation is claimed
 Always encrypt sensitive information
 🤝 Contributing
 This is a research/educational project. Potential enhancements:
@@ -655,7 +657,7 @@ JARVIS-X is more than a demo—it's a blueprint for the future of AI systems:
 ✅ Transparent: Explainable decisions
 ✅ Interactive: Voice-enabled
 ✅ Versatile: Multi-domain applications
-✅ Production-Ready: Real-world deployment
+⚠️ Research prototype: Requires independent validation, security review, and operational hardening before real-world deployment
 Built with ❤️ as a demonstration of self-evolving AI systems
 
 🏠 Home • 📊 Dashboard • 🎙️ JARVIS-X
